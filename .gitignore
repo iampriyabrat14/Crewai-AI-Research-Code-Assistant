@@ -6,6 +6,10 @@ __pycache__/
 # C extensions
 *.so
 
+# env
+crewaiprj
+
+
 # Distribution / packaging
 .Python
 build/

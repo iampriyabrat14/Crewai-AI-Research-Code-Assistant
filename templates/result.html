@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h3>Executive Report</h3>
+<p>{{ report }}</p>
+
+{% if chart %}
+<h3>Chart</h3>
+<img src="/{{ chart }}" width="600">
+{% endif %}
+
+<h3>Data Table</h3>
+{{ table | safe }}
+
+<br><br>
+<a href="/">Go Back</a>
+
+</body>
+</html>

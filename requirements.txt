@@ -3,3 +3,7 @@ crewai
 langchain
 openai
 python-dotenv
+duckdb
+pandas
+matplotlib
+groq

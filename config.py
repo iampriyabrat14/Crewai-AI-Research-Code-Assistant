@@ -1,7 +1,13 @@
 import os
+from crewai import LLM
 from dotenv import load_dotenv
 
 load_dotenv()
 
-OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
-MODEL_NAME = "gpt-4o-mini"
+def get_llm(temp=0):
+    return LLM(
+        model="openai/gpt-oss-120b",
+        api_key=os.getenv("GROQ_API_KEY"),
+        # base_url="https://api.groq.com/openai/v1",
+        temperature=temp
+    )
